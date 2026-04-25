@@ -1,0 +1,13 @@
+# Django Core
+Django==6.0.4
+djangorestframework==3.17.1
+
+# Database
+mysqlclient==2.2.8
+PyMySQL==1.1.2
+
+# Utilities
+Pillow==12.2.0
+asgiref==3.11.1
+sqlparse==0.5.5
+tzdata==2026.1
